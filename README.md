@@ -214,9 +214,9 @@ flowchart TD
 | Pallavi Pradhanya | Doctor Management |
 | Priyanka G | Appointment Management |
 | Pankaj Gowda S | Appointment Validation and Scheduling |
-| Sharanu Doddamani | Billing Management |
+| Sharanu Dodamani | Billing Management |
 | Saichythanya H.C.B | Appointment Search and Display |
 | Ayush H | Cancellation and Waiting List |
-| Karan Yadav Rao | User Interface and Main Menu |
+| Karan Yadavrao | User Interface and Main Menu |
 | Donit Jiju | Core Coding, Integration and Testing |
 | Sinchana N.C. | Documentation ONLY; no Java coding assigned |
